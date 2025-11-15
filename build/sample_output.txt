@@ -1,0 +1,9 @@
+Matrix multiply architecture test
+N=1024 tile=32 repeats=5
+
+CPU naive    : 5.62971 s, GFLOPS = 0.381455
+CPU blocked  : 0.133049 s, GFLOPS = 16.1406, max_err = 1.90735e-05
+CPU OpenMP   : 0.0827236 s, GFLOPS = 25.9597, max_err = 1.90735e-05
+GPU Naive    : 2.52355 ms, GFLOPS = 850.979, max_err = 1.90735e-05
+GPU Warp Shuf: 2.50778 ms, GFLOPS = 856.33, max_err = 1.90735e-05
+GPU Tiled Tr : 21.6787 ms, GFLOPS = 99.0597, max_err = 73.7508

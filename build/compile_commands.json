@@ -1,0 +1,62 @@
+[
+{
+  "directory": "/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/build",
+  "command": "/usr/bin/c++  -I/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/include -I/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src -std=gnu++17 -O3 -march=native -fopenmp -fopenmp -o CMakeFiles/matmul.dir/src/cpu_blocked.cpp.o -c /home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src/cpu_blocked.cpp",
+  "file": "/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src/cpu_blocked.cpp",
+  "output": "CMakeFiles/matmul.dir/src/cpu_blocked.cpp.o"
+},
+{
+  "directory": "/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/build",
+  "command": "/usr/bin/c++  -I/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/include -I/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src -std=gnu++17 -O3 -march=native -fopenmp -fopenmp -o CMakeFiles/matmul.dir/src/cpu_naive.cpp.o -c /home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src/cpu_naive.cpp",
+  "file": "/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src/cpu_naive.cpp",
+  "output": "CMakeFiles/matmul.dir/src/cpu_naive.cpp.o"
+},
+{
+  "directory": "/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/build",
+  "command": "/usr/bin/c++  -I/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/include -I/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src -std=gnu++17 -O3 -march=native -fopenmp -fopenmp -o CMakeFiles/matmul.dir/src/cpu_omp.cpp.o -c /home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src/cpu_omp.cpp",
+  "file": "/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src/cpu_omp.cpp",
+  "output": "CMakeFiles/matmul.dir/src/cpu_omp.cpp.o"
+},
+{
+  "directory": "/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/build",
+  "command": "/usr/bin/c++  -I/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/include -I/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src -std=gnu++17 -O3 -march=native -fopenmp -fopenmp -o CMakeFiles/matmul.dir/src/main.cpp.o -c /home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src/main.cpp",
+  "file": "/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src/main.cpp",
+  "output": "CMakeFiles/matmul.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/build",
+  "command": "/usr/bin/c++  -I/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/include -I/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src -std=gnu++17 -O3 -march=native -fopenmp -fopenmp -o CMakeFiles/matmul.dir/src/utils.cpp.o -c /home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src/utils.cpp",
+  "file": "/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src/utils.cpp",
+  "output": "CMakeFiles/matmul.dir/src/utils.cpp.o"
+},
+{
+  "directory": "/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/build",
+  "command": "/opt/cuda/bin/nvcc -forward-unknown-to-host-compiler  --options-file CMakeFiles/matmul.dir/includes_CUDA.rsp -std=c++17 \"--generate-code=arch=compute_75,code=[compute_75,sm_75]\" \"--generate-code=arch=compute_86,code=[compute_86,sm_86]\" -O3 -march=native --use_fast_math -x cu -rdc=true -c /home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src/gpu_host_helpers.cu -o CMakeFiles/matmul.dir/src/gpu_host_helpers.cu.o",
+  "file": "/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src/gpu_host_helpers.cu",
+  "output": "CMakeFiles/matmul.dir/src/gpu_host_helpers.cu.o"
+},
+{
+  "directory": "/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/build",
+  "command": "/opt/cuda/bin/nvcc -forward-unknown-to-host-compiler  --options-file CMakeFiles/matmul.dir/includes_CUDA.rsp -std=c++17 \"--generate-code=arch=compute_75,code=[compute_75,sm_75]\" \"--generate-code=arch=compute_86,code=[compute_86,sm_86]\" -O3 -march=native --use_fast_math -x cu -rdc=true -c /home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src/gpu_naive.cu -o CMakeFiles/matmul.dir/src/gpu_naive.cu.o",
+  "file": "/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src/gpu_naive.cu",
+  "output": "CMakeFiles/matmul.dir/src/gpu_naive.cu.o"
+},
+{
+  "directory": "/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/build",
+  "command": "/opt/cuda/bin/nvcc -forward-unknown-to-host-compiler  --options-file CMakeFiles/matmul.dir/includes_CUDA.rsp -std=c++17 \"--generate-code=arch=compute_75,code=[compute_75,sm_75]\" \"--generate-code=arch=compute_86,code=[compute_86,sm_86]\" -O3 -march=native --use_fast_math -x cu -rdc=true -c /home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src/gpu_tiled_transpose.cu -o CMakeFiles/matmul.dir/src/gpu_tiled_transpose.cu.o",
+  "file": "/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src/gpu_tiled_transpose.cu",
+  "output": "CMakeFiles/matmul.dir/src/gpu_tiled_transpose.cu.o"
+},
+{
+  "directory": "/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/build",
+  "command": "/opt/cuda/bin/nvcc -forward-unknown-to-host-compiler  --options-file CMakeFiles/matmul.dir/includes_CUDA.rsp -std=c++17 \"--generate-code=arch=compute_75,code=[compute_75,sm_75]\" \"--generate-code=arch=compute_86,code=[compute_86,sm_86]\" -O3 -march=native --use_fast_math -x cu -rdc=true -c /home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src/gpu_warp_shuffle.cu -o CMakeFiles/matmul.dir/src/gpu_warp_shuffle.cu.o",
+  "file": "/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src/gpu_warp_shuffle.cu",
+  "output": "CMakeFiles/matmul.dir/src/gpu_warp_shuffle.cu.o"
+},
+{
+  "directory": "/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/build",
+  "command": "/opt/cuda/bin/nvcc -forward-unknown-to-host-compiler  --options-file CMakeFiles/matmul.dir/includes_CUDA.rsp -std=c++17 \"--generate-code=arch=compute_75,code=[compute_75,sm_75]\" \"--generate-code=arch=compute_86,code=[compute_86,sm_86]\" -O3 -march=native --use_fast_math -x cu -rdc=true -c /home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src/transpose.cu -o CMakeFiles/matmul.dir/src/transpose.cu.o",
+  "file": "/home/ssheersh/Documents/Samyak_Documents/College_Notes/Senior/Sem_7/ACSA/Project/Project_2.0/src/transpose.cu",
+  "output": "CMakeFiles/matmul.dir/src/transpose.cu.o"
+}
+]
